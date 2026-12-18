@@ -8,12 +8,12 @@ X-WR-TIMEZONE:America/Santiago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pumalal-resumen-2026-12-17@podas
-DTSTAMP:20261217T170724Z
-DTSTART;TZID=America/Santiago:20261217T074500
-DTEND;TZID=America/Santiago:20261217T080000
+UID:pumalal-resumen-2026-12-18@podas
+DTSTAMP:20261218T163846Z
+DTSTART;TZID=America/Santiago:20261218T074500
+DTEND;TZID=America/Santiago:20261218T080000
 SUMMARY:🌿 Resumen climático Podas Pumalal
-DESCRIPTION:Generado: 17-12-2026 14:07\nLluvia 72 h: 18.1 mm\nMínima 72 h: 10.9 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
+DESCRIPTION:Generado: 18-12-2026 13:38\nLluvia 72 h: 4.9 mm\nMínima 72 h: 10.6 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -21,16 +21,16 @@ DESCRIPTION:🌿 Resumen climático Podas Pumalal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pumalal-38e89d97701f119b58aa@podas
-DTSTAMP:20261217T170724Z
-DTSTART;TZID=America/Santiago:20261217T083000
-DTEND;TZID=America/Santiago:20261217T090000
-SUMMARY:⚠️ POSTERGAR: poda · Boj / Lonicera nitida
-DESCRIPTION:Especie: Boj / Lonicera nitida (Buxus sempervirens / Lonicera nitida)\nLabor: poda · mantención superficial\nFecha base: 05-01-2027\nPrioridad: baja\nCriterio climático: POSTERGAR — lluvia acumulada prevista: 18.1 mm en 72 h\n\nInstrucciones:\nRecorte de caras exteriores y puntas.\n\nAntes de ejecutar: abrir Podas Pumalal Pro y revisar clima actualizado.
+UID:pumalal-a6a6476a7749a6f8cbba@podas
+DTSTAMP:20261218T163846Z
+DTSTART;TZID=America/Santiago:20270105T083000
+DTEND;TZID=America/Santiago:20270105T090000
+SUMMARY:🌿 HACER / VENTANA APTA: poda · Boj / Lonicera nitida
+DESCRIPTION:Especie: Boj / Lonicera nitida (Buxus sempervirens / Lonicera nitida)\nLabor: poda · mantención superficial\nFecha base: 05-01-2027\nPrioridad: baja\nCriterio climático: HACER / VENTANA APTA — sin alerta climática relevante\n\nInstrucciones:\nRecorte de caras exteriores y puntas.\n\nAntes de ejecutar: abrir Podas Pumalal Pro y revisar clima actualizado.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:⚠️ POSTERGAR: poda · Boj / Lonicera nitida
+DESCRIPTION:🌿 HACER / VENTANA APTA: poda · Boj / Lonicera nitida
 END:VALARM
 END:VEVENT
 END:VCALENDAR
