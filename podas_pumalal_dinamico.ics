@@ -8,12 +8,12 @@ X-WR-TIMEZONE:America/Santiago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pumalal-resumen-2026-12-24@podas
-DTSTAMP:20261224T173505Z
-DTSTART;TZID=America/Santiago:20261224T074500
-DTEND;TZID=America/Santiago:20261224T080000
+UID:pumalal-resumen-2026-12-25@podas
+DTSTAMP:20261225T173048Z
+DTSTART;TZID=America/Santiago:20261225T074500
+DTEND;TZID=America/Santiago:20261225T080000
 SUMMARY:🌿 Resumen climático Podas Pumalal
-DESCRIPTION:Generado: 24-12-2026 14:35\nLluvia 72 h: 27.2 mm\nMínima 72 h: 10.1 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
+DESCRIPTION:Generado: 25-12-2026 14:30\nLluvia 72 h: 16.8 mm\nMínima 72 h: 9.7 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -21,12 +21,12 @@ DESCRIPTION:🌿 Resumen climático Podas Pumalal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pumalal-a724b92edb7443117e7f@podas
-DTSTAMP:20261224T173505Z
-DTSTART;TZID=America/Santiago:20261224T083000
-DTEND;TZID=America/Santiago:20261224T090000
+UID:pumalal-e5833f817b426d7cd906@podas
+DTSTAMP:20261225T173048Z
+DTSTART;TZID=America/Santiago:20261225T083000
+DTEND;TZID=America/Santiago:20261225T090000
 SUMMARY:⚠️ POSTERGAR: poda · Boj / Lonicera nitida
-DESCRIPTION:Especie: Boj / Lonicera nitida (Buxus sempervirens / Lonicera nitida)\nLabor: poda · mantención superficial\nFecha base: 05-01-2027\nPrioridad: baja\nCriterio climático: POSTERGAR — lluvia acumulada prevista: 27.2 mm en 72 h\n\nInstrucciones:\nRecorte de caras exteriores y puntas.\n\nAntes de ejecutar: abrir Podas Pumalal Pro y revisar clima actualizado.
+DESCRIPTION:Especie: Boj / Lonicera nitida (Buxus sempervirens / Lonicera nitida)\nLabor: poda · mantención superficial\nFecha base: 05-01-2027\nPrioridad: baja\nCriterio climático: POSTERGAR — lluvia acumulada prevista: 16.8 mm en 72 h\n\nInstrucciones:\nRecorte de caras exteriores y puntas.\n\nAntes de ejecutar: abrir Podas Pumalal Pro y revisar clima actualizado.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
