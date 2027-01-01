@@ -8,12 +8,12 @@ X-WR-TIMEZONE:America/Santiago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pumalal-resumen-2026-12-31@podas
-DTSTAMP:20261231T182941Z
-DTSTART;TZID=America/Santiago:20261231T074500
-DTEND;TZID=America/Santiago:20261231T080000
+UID:pumalal-resumen-2027-01-01@podas
+DTSTAMP:20270101T184544Z
+DTSTART;TZID=America/Santiago:20270101T074500
+DTEND;TZID=America/Santiago:20270101T080000
 SUMMARY:🌿 Resumen climático Podas Pumalal
-DESCRIPTION:Generado: 31-12-2026 15:29\nLluvia 72 h: 0.0 mm\nMínima 72 h: 9.2 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
+DESCRIPTION:Generado: 01-01-2027 15:45\nLluvia 72 h: 0.1 mm\nMínima 72 h: 11.5 °C\nAbrir app Podas Pumalal Pro antes de ejecutar labores.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -21,8 +21,8 @@ DESCRIPTION:🌿 Resumen climático Podas Pumalal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pumalal-7fdfdf25e39e42b2ec4f@podas
-DTSTAMP:20261231T182941Z
+UID:pumalal-1eca637769114c3e3b04@podas
+DTSTAMP:20270101T184544Z
 DTSTART;TZID=America/Santiago:20270105T083000
 DTEND;TZID=America/Santiago:20270105T090000
 SUMMARY:🌿 HACER / VENTANA APTA: poda · Boj / Lonicera nitida
